@@ -33,14 +33,14 @@ It supports both Normally Open (NO) and Normally Closed (NC) relays, along with 
 Using ESP-IDF Component Manager:
 
 ```bash
-idf.py add-dependency "relay^2.0.0"
+idf.py add-dependency "fbseletronica/relay^2.0.0"
 ```
 
 Or manually in your `idf_component.yml`:
 
 ```yaml
 dependencies:
-  relay: "^2.0.0"
+  fbseletronica/relay: "^2.0.0"
 ```
 
 ---
